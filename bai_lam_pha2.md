@@ -5,7 +5,7 @@
 - **Lớp: CNTT1
 - **Link repository: https://github.com/dungvyvp2007-tech/IT301A-KS25-HACKATHON-B25DTCN083-NGUYEN-QUY-DUNG
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): ChatGPT
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:https://chatgpt.com/s/cx_6b234c703eac81919002abdb40f3ce62
 
 ## 4.6. Máy rời hàng chờ
 
